@@ -1,1 +1,1 @@
-Here is where a representation of the database schema lives.
+Here is where a representation of the routes and route-relations lives.
