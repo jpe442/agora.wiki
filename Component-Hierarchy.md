@@ -27,12 +27,12 @@ Back to [Table of Contents](table-of-contents)...
     + AnswerIndexContainer
       + AnswerIndex
 
++ AnswerIndexContainer
+  + AnswerIndex
+    + AnswerDetailContainer
+      + AnswerDetail
+
 + AnswerFormContainer
   + AnswerForm
-
-+ AnswerDetailContainer
-  + AnswerDetail
-
-
 
 
