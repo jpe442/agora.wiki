@@ -18,19 +18,19 @@ Back to [Table of Contents](table-of-contents)...
         + FollowedQuestion
     + UserProfileContainer
       + UserProfile
-
-+ QuestionFormContainer
-  + QuestionForm
+    + QuestionFormContainer
+      + QuestionForm
 
 + QuestionDetailContainer
   + QuestionDetail
     + AnswerIndexContainer
       + AnswerIndex
+        + AnswerIndexContainer
+          + AnswerIndex
+            + AnswerDetailContainer
+              + AnswerDetail
 
-+ AnswerIndexContainer
-  + AnswerIndex
-    + AnswerDetailContainer
-      + AnswerDetail
+
 
 + AnswerFormContainer
   + AnswerForm
