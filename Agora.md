@@ -1,0 +1,1 @@
+Welcome to Agora Wiki. Please check out the [Table of Contents](table-of-contents).
