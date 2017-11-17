@@ -3,9 +3,13 @@
   + MainPage (all other Components are rendered inside here)
   + Footer
 
-
 + SessionFormContainer
-+ --SessionForm
+  + SessionForm
+
++ SignUpContainer
+  ++SignUpForm
+
++
 
 
 
