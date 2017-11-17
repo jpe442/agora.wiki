@@ -1,3 +1,5 @@
+Back to [Table of Contents](table-of-contents)...
+
 + App
   + NavBar
   + MainPage (all other Components are rendered inside here)
@@ -9,12 +11,28 @@
 + SignUpContainer
   + SignUpForm
 
++ UserHomePageContainer
+  + UserHomePage
+    + FollowedQuestionIndexContainer
+      + FollowedQuestionIndex
+        + FollowedQuestion
+    + UserProfileContainer
+      + UserProfile
+
 + QuestionFormContainer
   + QuestionForm
 
-+ 
++ QuestionDetailContainer
+  + QuestionDetail
+    + AnswerIndexContainer
+      + AnswerIndex
+
++ AnswerFormContainer
+  + AnswerForm
+
++ AnswerDetailContainer
+  + AnswerDetail
 
 
 
 
-Back to [Table of Contents](table-of-contents)...
