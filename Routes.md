@@ -6,7 +6,7 @@ Here is where a representation of the routes and route-relations lives.
 
 + /login
 + /signup
-+ /feed - question feed/homepage
++ /feed - question feed/homepage/
 + /users/:userId - user profile
 + /questions/new - create a new question
 + /questions/:questionId - question show
