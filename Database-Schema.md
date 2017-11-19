@@ -12,9 +12,19 @@ The database schema for Agora is structured as follows (I do not list updated-at
   + title: string
   + body: text
  
++ answers
+  + id: integer
+  + user_id: integer
+  + question_id: integer
+  + title: string
+  + body: text
 
-
-
++ comments
+  + id: integer
+  + user_id: integer
+  + answer_id: integer
+  + title: string
+  + body: text
 
 
 
