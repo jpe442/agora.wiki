@@ -26,3 +26,16 @@ Here is where a representation of the routes and route-relations lives.
   + POST api/questions - creates a question
   + PATCH api/questions/:id - edits a question
   + DELETE api/questions/:id - deletes a question
+
++ answers
+  + GET api/questions/:questionId/answers - returns the answers for a particular question
+  + GET api/questions/:questionId/answers/:id - returns the requested answer to a question
+  + POST api/questions/:questionId/answers - creates an answer to a question
+  + PATCH api/questions/:questionId/answers/:id - edits an answer to a question
+  + DELETE api/questions/:questionId/answers/:id - deletes an answer to a question
+
++ comments
+  + GET api/questions/:questionId/answers/:answerId/comments - returns the comments to an answer to a question
+  + POST api/questions/:questionId/answers/:answerId/comments - creates a comment to a answer to a question
+  + PATCH api/questions/:questionId/answers/:answerId/comments/:id - edits a comment to an answer to a question
+  + DELETE api/questions/:questionId/answers/:answerId/comments/:id - deletes a comment to an answer to a question
