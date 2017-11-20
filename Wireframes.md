@@ -2,7 +2,7 @@
 
 + [Site Map](https://i.imgur.com/2JYtPIB.png)
 
-+ [Splash Page](https://i.imgur.com/1L0PWef.png)
++ [Splash Page - Sign In or Sign Up Modal](https://i.imgur.com/1L0PWef.png)
 
 + [User Homepage/Question Feed/](https://i.imgur.com/zxUEAWu.png)
 
