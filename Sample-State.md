@@ -19,8 +19,20 @@
             body: "Chairs are great for sitting, but what would we do without doors?",
             interlocutor_id: 25,
           }
-        },
+       
+    answers: {
 
+
+
+    }
+
+    comments: {
+      1: {
+       
+      }
+  }
+
+    }
      users: {
           11: {
             id: 11,
@@ -37,6 +49,9 @@
           }
         }
       },
+
+    }
+    
       ui: {
         loading: true/false
       },
@@ -49,6 +64,7 @@
         username: "phaedrus",
       }
     }
+
 
 <br/>
 
