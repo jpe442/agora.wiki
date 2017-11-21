@@ -1,6 +1,6 @@
 ## Mockups
 
-+ [Site Map](https://i.imgur.com/2JYtPIB.png)
++ [Site Map](wiki/wireframes/AgoraPlan.pdf)
 
 + [Splash Page - Sign In or Sign Up Modal](https://i.imgur.com/1L0PWef.png)
 
