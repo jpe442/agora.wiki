@@ -6,11 +6,11 @@
 
 ### User Homepage/User Question Feed & Search(https://github.com/jpe442/agora/blob/master/wiki/wireframes/User%20Homepage.png)
 
-### Question Form Modal(https://github.com/jpe442/agora/blob/master/wiki/wireframes/Question%20Form%20Modal.png)
+### Question Form Modal![](https://github.com/jpe442/agora/blob/master/wiki/wireframes/Question%20Form%20Modal.png)
 
-### Question Show/Answers Index/Comment Form(https://github.com/jpe442/agora/blob/master/wiki/wireframes/Question%20Show%20_%20Answer%20Index%20_%20Comment%20Form.png)
+### Question Show/Answers Index/Comment Form![](https://github.com/jpe442/agora/blob/master/wiki/wireframes/Question%20Show%20_%20Answer%20Index%20_%20Comment%20Form.png)
 
-### Answer Form (https://github.com/jpe442/agora/blob/master/wiki/wireframes/Answer%20Form.png)
+### Answer Form ![](https://github.com/jpe442/agora/blob/master/wiki/wireframes/Answer%20Form.png)
 
 
 Back to [Table of Contents](table-of-contents)...
