@@ -8,7 +8,7 @@ The database schema for Agora is structured as follows (I do not list updated-at
 
 + questions
   + id: integer 
-  + user_id: integer, null: false, unique: true
+  + interlocutor_id: integer, null: false, unique: true
   + title: string, null: false
   + body: text, null: false
   + topic: string
@@ -16,16 +16,17 @@ The database schema for Agora is structured as follows (I do not list updated-at
 
 + answers
   + id: integer
-  + user_id: integer, null: false
+  + rhetor_id: integer, null: false
   + question_id: integer, null: false
   + title: string, null: false
   + body: text, null: false
 
 + comments
   + id: integer
-  + user_id: integer, null_false
-  + answer_id: integer, null_false
-  + title: string, null_false
-  + body: text, null_false
+  + commentor_id: integer, null: false
+  + answer_id: integer, null: false
+  + parent_id: integer, null: false
+  + title: string, null: false
+  + body: text, null: false
 
 Back to [Table of Contents](table-of-contents)...
