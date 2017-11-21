@@ -19,18 +19,29 @@
             body: "Chairs are great for sitting, but what would we do without doors?",
             interlocutor_id: 25,
           }
-       
-    answers: {
-        
-        
-    
-    }
+        }
+        answers: {
+          1: {
+             id: 1,
+             rhetor_id: 34,
+             question_id: 3,
+             title: "Chairs for sure!",
+             body: "I mean, you can literally sit on them."
+          2: {
+             id: 2,
+             rhetor_id: 23,
+             question_id: 4,
+             title: "Doors are better. Period."
+             body: "Without doors, we would either have to knock down walls to get to other rooms, or just walk in 
+                    blindly. Thus, we would either have too-much privacy or not enough."
+     
+         }
 
     comments: {
       1: {
        
       }
-  }
+    }
 
     }
      users: {
@@ -60,7 +71,7 @@
         questionForm: ["Question title cannot be blank"],
       },
       session: {
-        id: 11,
+        id: 23,
         username: "phaedrus",
       }
     }
