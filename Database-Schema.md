@@ -1,4 +1,4 @@
-The database schema for Agora is structured as follows (I do not list updated-at or created-at columns here, but each table have these columns in implementation):
+The database schema for Agora is structured as follows (I do not list updated-at or created-at columns here, but each table has these columns in implementation):
 
 + users
   + id: integer
