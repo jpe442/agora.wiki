@@ -34,15 +34,16 @@
              title: "Doors are better. Period."
              body: "Without doors, we would either have to knock down walls to get to other rooms, or just walk in 
                     blindly. Thus, we would either have too-much privacy or not enough."
-     
+        }
+        comments: {
+          1: {
+              id: 1,
+              commentor_id: 23,
+              answer_id: 2,
+              parent_id: null,
+              message: "Agreed. Team doors all the way."
+             }
          }
-
-    comments: {
-      1: {
-       
-      }
-    }
-
     }
      users: {
           11: {
@@ -59,10 +60,8 @@
             username: "plato99",
           }
         }
-      },
-
+  
     }
-    
       ui: {
         loading: true/false
       },
@@ -71,7 +70,7 @@
         questionForm: ["Question title cannot be blank"],
       },
       session: {
-        id: 23,
+        id: 123,
         username: "phaedrus",
       }
     }
