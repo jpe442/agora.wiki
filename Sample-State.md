@@ -22,34 +22,35 @@
         }
         answers: {
           1: {
-             id: 1,
-             rhetor_id: 34,
-             question_id: 3,
-             title: "Chairs for sure!",
-             body: "I mean, you can literally sit on them."
+            id: 1,
+            rhetor_id: 34,
+            question_id: 3,
+            title: "Chairs for sure!",
+            body: "I mean, you can literally sit on them."
+          }
           2: {
-             id: 2,
-             rhetor_id: 23,
-             question_id: 4,
-             title: "Doors are better. Period."
-             body: "Without doors, we would either have to knock down walls to get to other rooms, or just walk in 
+            id: 2,
+            rhetor_id: 23,
+            question_id: 4,
+            title: "Doors are better. Period."
+            body: "Without doors, we would either have to knock down walls to get to other rooms, or just walk in 
                     blindly. Thus, we would either have too-much privacy or not enough."
-        }
-        comments: {
-          1: {
-              id: 1,
-              commentor_id: 23,
-              answer_id: 2,
-              parent_id: null,
-              message: "Agreed. Team doors all the way."
-             }
+          }
          }
-    }
-     users: {
-          11: {
-            id: 11,
-            username: "phaedrus",
-    
+         comments: {
+           1: {
+             id: 1,
+             commentor_id: 23,
+             answer_id: 2,
+             parent_id: null,
+             message: "Agreed. Team doors all the way."
+             }
+          }
+          users: {
+            11: {
+              id: 11,
+              username: "phaedrus",
+          },
           23: {
             id: 23,
             username: "socr8s",
@@ -60,8 +61,7 @@
             username: "plato99",
           }
         }
-  
-    }
+      },
       ui: {
         loading: true/false
       },
