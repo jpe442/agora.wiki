@@ -50,17 +50,16 @@
             11: {
               id: 11,
               username: "phaedrus",
-          },
-          23: {
-            id: 23,
-            username: "socr8s",
-
-          },
-          25: {
-            id: 25,
-            username: "plato99",
+            },
+            23: {
+              id: 23,
+              username: "socr8s",
+            },
+            25: {
+              id: 25,
+              username: "plato99",
+            }
           }
-        }
       },
       ui: {
         loading: true/false
