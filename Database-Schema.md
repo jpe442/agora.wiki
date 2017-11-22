@@ -25,8 +25,7 @@ The database schema for Agora is structured as follows (I do not list updated-at
   + id: integer
   + commentor_id: integer, null: false
   + answer_id: integer, null: false
-  + parent_id: integer, null: false
-  + title: string, null: false
-  + body: text, null: false
+  + parent_id: integer
+  + message: string, null: false
 
 Back to [Table of Contents](table-of-contents)...
